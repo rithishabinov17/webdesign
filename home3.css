@@ -1,0 +1,111 @@
+body{
+background-color:rgb(255, 204, 229)
+ ;
+}
+.a{
+    border-radius:5000px ;
+    width: 30px;
+    height: 30px;
+    margin-left: 10px;
+}
+span{
+    color: rgb(0,128,0);
+    font-size: larger;
+text-shadow: 2px 2px peru;
+
+}
+ul{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: -0px;
+    margin-left: 300px;
+}
+
+li{
+    list-style: none;
+    text-transform: uppercase;
+
+}
+
+a{
+    color: rgb(255,128,128);
+text-decoration: none;
+
+
+}
+mark{
+    background-color: aqua;
+}
+
+#logo{
+    display: flex;
+    justify-items: left;
+    justify-items: center;
+    gap: 10px;
+    position: fixed;
+    top: 0;
+    
+    }
+.b{
+    margin-left: 200px;
+}
+#t{
+    background-color:rgb(15,37,87);
+height:80vh;
+margin-top: 30px;
+
+}
+img{
+    width: 400px;
+    margin-left: 30px;
+    border-radius: 50px;
+    transition: trasanform 2s;
+
+}
+img:hover{
+    transform: scale(1.5);
+}
+h3{
+    color: aliceblue;
+    margin-left: 600px;
+    margin-top: -250px;
+    text-transform: uppercase;
+    font-size: 30px;
+}
+p{
+    color: aliceblue;
+    font-size: 30px;
+    margin-left: 500px;
+    margin-top: -100px;
+}
+#u{
+    color: aliceblue;
+    margin-left: 500px;
+}
+h1{
+    color: aliceblue;
+    margin-left: 1000px;
+    margin-top: -100px;
+    font-weight: bold;
+}
+.h{
+    color: aliceblue;
+    margin-left: 1000px;
+    margin-top: -10px;
+    font-weight: bold;
+font-size: 20px;
+}
+.f{
+    
+    margin-left: 1000px;
+    margin-top: -200px;
+    animation:ant 2s infinite;
+}
+
+@keyframes ant{
+    50%{
+    margin-right: 20px;
+    transform: scale(0.8);   
+    }
+}
